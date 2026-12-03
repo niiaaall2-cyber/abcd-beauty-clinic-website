@@ -36,7 +36,9 @@ import { SERVICES, ServiceCategory, fromPrice, itemLabel, bookingValue, menuLabe
 
 const PHONE_DISPLAY = '062385 70877';
 const PHONE_TEL = 'tel:+916238570877';
-const WHATSAPP = 'https://wa.me/916238570877';
+// WhatsApp + booking requests (all wa.me links and the booking form use this)
+const WHATSAPP = 'https://wa.me/917012121125';
+const WHATSAPP_DISPLAY = '+91 70121 21125';
 const INSTAGRAM = 'https://www.instagram.com/abcdbeautyclinic';
 const MAPS_KANHANGAD = 'https://www.google.com/maps/search/?api=1&query=ABCD+Beauty+Clinic+Kanhangad+Kerala';
 const MAPS_CHERKALA = 'https://www.google.com/maps/search/?api=1&query=ABCD+Beauty+Clinic+Cherkala+Kasaragod';
@@ -942,7 +944,7 @@ const Booking = ({ preset, onPresetUsed }: { preset: { service: string; n: numbe
               </a>
               <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="card p-4 flex items-center gap-3 hover:shadow-[var(--shadow-lift)] transition-shadow">
                 <span className="w-11 h-11 rounded-full bg-[#25D366]/12 text-[#1DA851] flex items-center justify-center"><WhatsAppIcon size={19} /></span>
-                <span><span className="block text-[12px] text-muted">Chat with us</span><span className="block font-semibold text-plum">WhatsApp</span></span>
+                <span><span className="block text-[12px] text-muted">WhatsApp</span><span className="block font-semibold text-plum">{WHATSAPP_DISPLAY}</span></span>
               </a>
             </div>
           </Reveal>
